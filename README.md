@@ -114,7 +114,8 @@ Execute the program using runserver command.
 </html>
 ```
 # OUTPUT
-<img width="1672" height="941" alt="Saveetha College Timetable Dashboard" src="https://github.com/user-attachments/assets/248ab4f7-4749-44c4-bd37-aead4a4b3084" />
+<img width="1672" height="941" alt="College Slot Time Table Dashboard" src="https://github.com/user-attachments/assets/368cb5a9-defd-476a-afc4-cf5511c7ff35" />
+
 
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
